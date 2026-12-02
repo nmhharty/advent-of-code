@@ -24,15 +24,9 @@ advent-of-code/
 │   ├── input/                              # input for all 2026 puzzles  
 │   ├── day01/
 │   │   ├── solution.R                      # Solution code for Part 1 & Part 2
-│   │   ├── example.txt                     # Sample input from puzzle prompt
 │   ├── day02/
 │   └── ...
 ├── utils/                                  # Shared helper functions (grid traversal, parsing, math)
 ├── scripts/                                # Automation scripts (scaffolding, benchmarking)
 └── README.md
 ```
-
-Day,Puzzle,Part 1,Part 2,Runtime,Notes
-01,Day 1 Title,⭐,⭐,1.2 ms,Hash map / sorting
-02,Day 2 Title,⭐,☆,—,In progress
-03,—,☆,☆,—,—
