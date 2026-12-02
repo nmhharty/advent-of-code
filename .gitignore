@@ -36,9 +36,13 @@ vignettes/*.pdf
 *.utf8.md
 *.knit.md
 
+# input files
+*/input/
+
 # R Environment Variables
 .Renviron
 .env
+utils/authentication.R
 
 # pkgdown site
 docs/
@@ -49,7 +53,7 @@ po/*~
 # RStudio Connect folder
 rsconnect/
 
-# compiled code 
+# compiled code
 src/*.o
 src/*.so
 src/*.dll
